@@ -2504,6 +2504,28 @@
         "veluga.72-regulatory-filing.permit-requirements-db",
         "veluga.72-regulatory-filing.regulatory-filing"
       ]
+    },
+    {
+      "id": "veluga.deep-work-assistant.deep-work-assistant",
+      "type": "skill",
+      "name": "긴 작업 기록·검토 가이드",
+      "description": "Deep Work Assistant (deep-work-assistant). 긴 작업 도우미 팀의 원문·작업 범위·산출물 버전·독립 검토·재개 기록을 관리하는 스킬. 실제 앱·모델 수용 대기 중인 0.1.0 후보.",
+      "version": "0.1.0",
+      "author": "Veluga",
+      "path": "skills/deep-work-assistant/deep-work-assistant",
+      "dependencies": []
+    },
+    {
+      "id": "veluga.deep-work-assistant",
+      "type": "agent-team",
+      "name": "긴 작업 도우미",
+      "description": "Deep Work Assistant (deep-work-assistant). 딥 모드에서 긴 문서 분석, 매뉴얼 개정, 번역, 조사 보고서를 나누어 처리하고 원문 근거·독립 검토·미완료 범위·결과 파일을 기록하는 팀. 스킬 1개와 읽기 전용 분석자·검토자 2명. 실제 앱·모델 수용 대기 중인 0.1.0 후보.",
+      "version": "0.1.0",
+      "author": "Veluga",
+      "path": "agents/deep-work-assistant",
+      "members": [
+        "veluga.deep-work-assistant.deep-work-assistant"
+      ]
     }
   ]
 }
